@@ -114,7 +114,7 @@
         ("bindfs", bindfs)
       )
     )
-    (inputs
+    (propagated-inputs
       `(
         ("curl", curl)
         ("sed", sed)
